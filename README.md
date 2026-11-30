@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,976</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>12,268</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 04:18 UTC</sub>
+<sub>Snapshot 2026-11-30 08:17 UTC</sub>
 
 </div>
 
@@ -50,20 +50,25 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 
 ## Open jobs
 
-**11,976 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 04:18 UTC.** Apply links go to the employer's career page or hiring system.
+**12,268 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 08:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Senior Analyst - Vehicle Marketing Series | toyota | Plano, Texas |  | 2026-11-30 | [Apply](https://toyota.wd503.myworkdayjobs.com/en-US/tmna/job/Plano-Texas/Senior-Analyst---Vehicle-Marketing-Series_10334026) |
+| Marketing Intern | livenation | Minneapolis, MN, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Minneapolis-MN-USA/Marketing-Intern_JR-94541-3) |
+| Marketing Intern | livenation | University City, MO, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/University-City-MO-USA/Marketing-Intern_JR-94520) |
+| Marketing Intern | livenation | New Orleans, LA, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/New-Orleans-LA-USA/Marketing-Intern_JR-94517-1) |
+| Product Marketing Manager | spearbio | Woburn, MA Headquarters | $125k-130k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/spearbio/072dbfe8-ec04-4ed6-8eb0-3957008e940e) |
 | Marketing Analytics Undergraduate Summer Intern | centene | Remote-IL |  | 2026-11-30 | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808) |
 | Senior Manager-Enterprise Communications | rehlko | Milwaukee, WI |  | 2026-11-30 | [Apply](https://rehlko.wd12.myworkdayjobs.com/en-US/reh/job/Milwaukee-WI/Senior-Manager-Enterprise-Communications_R05196) |
 | GROWTH OPPORTUNITIES Shift Lead (7516) | Domino's | Murray, UT, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164193662) |
 | GROWTH OPPORTUNITIES Shift Lead (9113) | Domino's | West Jordan, UT, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164199764) |
 | GROWTH OPPORTUNITIES Shift Lead (7514) | Domino's | Murray, UT, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164205586) |
-| Creator Campaign Manager | SpaceX | San Francisco, CA |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946279002?gh_jid=8946279002) |
-| Brand Paid Media Manager | SpaceX | San Francisco, CA |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946275002?gh_jid=8946275002) |
+| Product Marketing Manager | SpaceX | San Francisco, CA |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946294002?gh_jid=8946294002) |
+| Performance Marketing Manager | SpaceX | San Francisco, CA |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946292002?gh_jid=8946292002) |
+| Lifecycle Growth Manager | SpaceX | San Francisco, CA |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946290002?gh_jid=8946290002) |
 | Creator Partnerships Specialist, UGC | personalizedbeautydiscoveryincdbaipsy | Santa Monica, CA |  | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/personalizedbeautydiscoveryincdbaipsy/jobs/5481999008) |
-| LN Concerts, Regional Marketing Coordinator | livenation | 2 Locations |  | 2026-11-29 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Dallas-TX-USA/LN-Concerts--Regional-Marketing-Coordinator_JR-94345) |
 | Senior Product Marketing Manager | RunPod | Remote - USA |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/runpod/8a439e35-2c11-4378-9d39-cb83d8f3867b) |
 | Creative Director, Digital Platforms | openai | New York City | $223k-318k/yr | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/openai/9d54a8e7-295c-4827-b1f4-aaeb5abb5476) |
 | Head of Marketing | clera | Los Angeles | $200k-275k/yr | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/Clera/99741be9-edee-4e57-a49d-ac368178ff87) |
@@ -92,6 +97,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Field Marketing Manager | ethyca | New York City | $100k-145k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/ethyca/b0080b4f-adf5-4eb9-8027-dbba7ae3707b) |
 | Senior Communications Manager | Alpaca | Remote - America |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/alpaca/jobs/6272486004) |
 | Senior Associate, Growth AI | clera | San Francisco | $150k-175k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/Clera/19d75c78-92eb-4acb-9ec8-6e6ade3a60f8) |
+| Creative Director | Ledge Lounger Inc | Remote Worker - N/A |  | 2026-11-26 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695280) |
 | Senior Loyalty Marketing Lead | xero | US: San Mateo (1875 South Grant Street) |  | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/xero/55da422b-7828-4262-9d29-7c37d492797b) |
 | Marketing Lead - Base44 | Wix | New York, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/Wix2/744000163922167) |
 | Social Media Moderation Team Leader | Jobs for Humanity | Morrow, GA, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000163919859) |
@@ -116,6 +122,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Senior Marketing Events Manager | cohesity | Santa Clara, CA - USA (Office) |  | 2026-11-26 | [Apply](https://cohesity.wd5.myworkdayjobs.com/en-US/cohesity_careers/job/Santa-Clara-CA---USA-Office/Senior-Marketing-Events-Manager_R05138) |
 | Interactive Marketing & Design Coordinator | asmglobal | Houston, TX |  | 2026-11-26 | [Apply](https://asmglobal.wd1.myworkdayjobs.com/en-US/careers/job/Houston-TX/Interactive-Marketing---Design-Coordinator_R100126760) |
 | Product Marketing Sr. Lead | Salesforce | 3 Locations |  | 2026-11-26 | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Product-Marketing-Sr-Lead_JR369148) |
+| Junior Referral Marketing Coordinator (Chicagoland) | Orthodontic Experts | Des Plaines, IL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694307) |
 | Technical Marketing Engineer | Nutanix | Durham, NC, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/nutanix/job/ore6Afw5) |
 | Global Marketing Manager - Fujiiryoki | Johnson Health Tech Companies | Cottage Grove, WI |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693558) |
 | Marketing Manager - Vision Fitness | Johnson Health Tech Companies | Cottage Grove, WI |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693817) |
@@ -130,6 +137,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Corporate Communications Coordinator | Rip City | Portland, OR, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/ripcity/job/ocg9BfwW) |
 | Product Marketing MBA Intern (Contract) | heygen | Los Angeles, San Francisco |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/heygen/jobs/5309913007) |
 | Field Marketing Manager | cision | Remote - USA |  | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/cision/jobs/5016490101) |
+| Sr. Paid Social Manager | finix | San Francisco | $140k-190k/yr | 2026-11-25 | [Apply](https://jobs.lever.co/finix/b144a35a-adf7-4073-9e27-5253f2203c25) |
 | Principal Brand Marketing Manager, B2B | Zocdoc | New York, NY |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/zocdoc/jobs/8418040) |
 | Junior Copywriter | veterinaryemergencygroupst | VEG Headquarters, White Plains, NY |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6264656004?gh_jid=6264656004) |
 | Director of Growth - Google Ads & PMax | wearerosie | Chicago, IL, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/wearerosie/3743990017098386) |
@@ -140,7 +148,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Senior Marketing Analytics & Audience Segmentation Specialist | lindawernerassociates | United States - Remote - (Onsite = Menlo Park 3 days preferred) |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/lindawernerassociates/jobs/5494897008) |
 | Senior Partner Marketing Experience Manager | Justworks | New York, New York |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/justworks/jobs/8417181?gh_jid=8417181) |
 | Senior Creative Technologist, AI | fanaticsfbg | Leeds, England, United Kingdom; London, England, United Kingdom; New... |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4524233009) |
-| Talent Brand Marketing & Events Specialist | ghsmartjobs | United States |  | 2026-11-25 | [Apply](https://jobs.lever.co/ghsmartjobs/9b6410d3-be06-48cd-b5ef-87e705ab6796) |
 | Sr. Manager, Site of Care Marketing | definiumtherapeutics | Remote |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6271506004) |
 | Product Marketing Lead | xbowcareers | US remote | $172k-258k/yr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/xbowcareers/4c83234b-5ab4-4871-8010-97829ac99d2c) |
 | Head of Growth | wordsmith | New York |  | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/wordsmith/3d60af9f-0474-43ee-924f-70a14fb45963) |
@@ -198,13 +205,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Patient Recruitment Communications Officer | Axle | Bethesda, MD |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/axle/jobs/5309371007) |
 | Director, Demand Generation | clickup | United States | $235k-302k/yr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/clickup/f27802b9-4928-442f-98f7-d8ed0101d20a) |
 | Channel Marketing Specialist | hq | Saint Paul, MN Campus |  | 2026-11-25 | [Apply](https://hq.wd12.myworkdayjobs.com/en-US/securian_external/job/Saint-Paul-MN-Campus/Channel-Marketing-Specialist_R-011058) |
-| Marketing Manager, BD Alaris Infusion System | bdx | USA CA - San Diego Bldg A&B |  | 2026-11-25 | [Apply](https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA-CA---San-Diego-Bldg-AB/Marketing-Manager--BD-Alaris-Infusion-System_R-559670-1) |
-| Director, WW Commercialization Learning, CASA & Marketing AI Capabilities | bristolmyerssquibb | Princeton - NJ - US |  | 2026-11-25 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Director--WW-Commercialization-Learning--CASA---Marketing-AI-Capabilities_R1608920) |
-| Strategic Communications Specialist | bah | San Diego, CA |  | 2026-11-25 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/San-Diego-CA/Strategic-Communications-Specialist_R0254274) |
-| Senior Demand Generation Marketing Manager | wrike | US - Remote |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/wrike/jobs/4758576005) |
-| Director, Product Marketing | rapidsos | United States (Remote) |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rapidsos/jobs/5300755007) |
-| Product Marketing Manager | Smiths Group | Edgewood, MD, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000163717479) |
-| Integrated Content Marketing Strategist | powerdigitalmarketing | Remote - United States |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5309416007) |
 <!-- JOBS_TABLE_END -->
 
 <details>
