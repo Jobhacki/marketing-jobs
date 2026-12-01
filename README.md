@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>12,179</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>12,381</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-01 08:18 UTC</sub>
+<sub>Snapshot 2026-12-01 12:17 UTC</sub>
 
 </div>
 
@@ -50,11 +50,16 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 
 ## Open jobs
 
-**12,179 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 08:18 UTC.** Apply links go to the employer's career page or hiring system.
+**12,381 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 12:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Community Partnerships & Marketing Manager | breakthrought1d | National Remote |  | 2026-12-01 | [Apply](https://breakthrought1d.wd115.myworkdayjobs.com/en-US/breakthrought1d/job/National-Remote/Community-Partnerships---Marketing-Manager_JR100999) |
+| Product Marketing Intern, Private Markets Data | Syntax | New York City |  | 2026-12-01 | [Apply](https://jobs.lever.co/syntax/f530148a-9d6c-4638-88e6-496a37202e7e) |
+| Product Marketing Intern, Indices and Syntax Direct | Syntax | New York City |  | 2026-12-01 | [Apply](https://jobs.lever.co/syntax/ef96708d-142c-47d0-9d8f-645d933cb149) |
+| Communications Specialist | City of New York | New York City, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148966) |
+| Paid Media Manager | swap | New York |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/swap/7dd00ba3-5497-469f-8002-7bc49fe0cc18) |
 | Director, Public Relations & Communications | thejacksonlaboratory | 2 Locations |  | 2026-12-01 | [Apply](https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/external_jax/job/New-York-New-York/Director--Public-Relations---Communications_JR006437) |
 | LN Media & Sponsorship // Regional Brand Manager | livenation | Hollywood, CA, USA |  | 2026-12-01 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Hollywood-CA-USA/LN-Media---Sponsorship----Regional-Brand-Manager_JR-94608) |
 | Product Marketing Demand Forecast Specialist | abb | USA, NC, Cary |  | 2026-12-01 | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/Product-Marketing-Demand-Forecast-Specialist_JR00054558) |
@@ -80,7 +85,14 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Communications Specialist, Senior | bah | Chantilly, VA |  | 2026-12-01 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Chantilly-VA/Communications-Specialist--Senior_R0254450-1) |
 | Marketing Communications Manager | abb | 2 Locations |  | 2026-12-01 | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/New-Berlin-Wisconsin-United-States-of-America/Marketing-Communications-Manager_JR00053163) |
 | Manager, Experiential Marketing – CVS Media Exchange (CMX) | CVS Health | 4 Locations |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Manager--Experiential-Marketing---CVS-Media-Exchange--CMX-_R1084418) |
-| Managing Director, Strategic Communications | pentagrp | Washington, D.C., and New York City |  | 2026-11-30 | [Apply](https://jobs.lever.co/pentagrp/63c55060-7670-4335-a4d9-6730a6046ba9) |
+| Senior Digital Growth Strategist | CooperSurgical | Trumbull, CT, United States |  | 2026-11-30 | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13337) |
+| Product & Marketing Analytics Manager | EXL | New York, United States |  | 2026-11-30 | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23251) |
+| Sales and Marketing Specialist | Sinclair | Dayton, OH, United States |  | 2026-11-30 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17698) |
+| Sales and Marketing Specialist | Sinclair | Wilkes Barre, PA, United States |  | 2026-11-30 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17697) |
+| Product Marketing Engineer | Texas Instruments | Tucson, AZ, United States |  | 2026-11-30 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016918) |
+| Senior Living Social Media and Event Manager (Multi-Site) | Oakmont Parkway | Clinton Township, MI |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698515) |
+| Sr Manager, Performance Marketing | Ro | New York, NY |  | 2026-11-30 | [Apply](https://jobs.lever.co/ro/c1f4a9b3-b6a8-4b71-9510-624f21f3354c) |
+| Growth Manager, SEM | Ro | New York, NY |  | 2026-11-30 | [Apply](https://jobs.lever.co/ro/634062a2-f126-4dce-83d2-db88befcbe82) |
 | Product Marketing Manager -ZPA | zscaler | Santa Clara, California, USA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5304061007) |
 | Product Marketing Manager - ThreatLabz | zscaler | Santa Clara, California, USA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5304063007) |
 | Director, Global Growth Marketing & Sales Enablement | SpaceX | New York City, NY |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946270002?gh_jid=8946270002) |
@@ -132,6 +144,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Marketing Intern | livenation | San Francisco, CA, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/San-Francisco-CA-USA/Marketing-Intern_JR-94524) |
 | Marketing Intern | livenation | Phoenix, AZ, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Phoenix-AZ-USA/Marketing-Intern_JR-94519) |
 | Director, Marketing Planning And Strategy - Cultural Marketing & Sponsorships | Walmart | (USA) Sam's Home Office AR Bentonville Home Office |  | 2026-11-30 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Sams-Home-Office-AR-Bentonville-Home-Office/Director--Marketing-Planning-And-Strategy---Cultural-Marketing---Sponsorships_R-2716041) |
+| Retail Intelligence Marketing Intern, Retail Marketing - Summer 2027 | NVIDIA | US, CA, Santa Clara |  | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Retail-Intelligence-Marketing-Intern--Retail-Marketing---Summer-2027_JR2030619) |
 | Sr. Manager, Marketing - Brand & Awareness Strategy | Capital One | 3 Locations |  | 2026-11-30 | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Manager--Marketing---Brand---Awareness-Strategy_R1006528-2) |
 | Director of Marketing | vim | New York, New York, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vim/jobs/8430258) |
 | Senior Integrated Campaigns Manager (Customer Expansion) | varicent | Austin, Texas |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/varicent/jobs/5496786008) |
@@ -175,7 +188,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Social Media Strategist | nc | Wake County, NC |  | 2026-11-30 | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/nc_careers/job/Wake-County-NC/Social-Media-Strategist_JR-129442) |
 | Marketing Coordinator - Planning | basspro | Springfield, MO (Bass Pro Shops Base Camp) |  | 2026-11-30 | [Apply](https://basspro.wd1.myworkdayjobs.com/en-US/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Marketing-Coordinator---Planning_R273338) |
 | Print Marketing Strategy Business Analyst | HP | 2 Locations |  | 2026-11-30 | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Print-Marketing-Strategy-Business-Analyst_3164312-2) |
-| Unit Director, Scientific Services - Medical Communications | Avalerehealth | Philadelphia, PA | $165k-185k/yr | 2026-11-30 | [Apply](https://jobs.lever.co/avalerehealth/75c5ac79-6de6-4688-9172-596d947b2b6e) |
 | Senior Field Marketing Manager: West & Central | torq | United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/torq/jobs/6273389004) |
 | VP, Marketing Strategy & Insights | nflcareers | New York, New York, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5492811008) |
 | Director, Strategic Media & Issues Management | Harvard University | Cambridge, MA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017124907) |
@@ -193,18 +205,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | GROWTH OPPORTUNITIES Shift Lead (7514) | Domino's | Murray, UT, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164205586) |
 | Transportation Sector Marketing Partner | GHD | PHOENIX, AZ, United States |  | 2026-11-29 | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29424) |
 | Product Marketing Manager | SpaceX | San Francisco, CA |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946294002?gh_jid=8946294002) |
-| Performance Marketing Manager | SpaceX | San Francisco, CA |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946292002?gh_jid=8946292002) |
-| Creator Partnerships Specialist, UGC | personalizedbeautydiscoveryincdbaipsy | Santa Monica, CA |  | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/personalizedbeautydiscoveryincdbaipsy/jobs/5481999008) |
-| Senior Product Marketing Manager | RunPod | Remote - USA |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/runpod/8a439e35-2c11-4378-9d39-cb83d8f3867b) |
-| Creative Director, Digital Platforms | openai | New York City | $223k-318k/yr | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/openai/9d54a8e7-295c-4827-b1f4-aaeb5abb5476) |
-| Head of Marketing | clera | Los Angeles | $200k-275k/yr | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/Clera/99741be9-edee-4e57-a49d-ac368178ff87) |
-| Field Marketing Lead | daydream | Lehi, Utah |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/daydream/877be5a0-7681-4886-a8ea-c4e700240799) |
-| Founding Growth Marketer | AgentMail | San Francisco |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/AgentMail/8200b4f6-d646-4d1e-b968-10d6ca078a15) |
-| Senior Marketing Manager | keebo | US-Remote |  | 2026-11-28 | [Apply](https://job-boards.greenhouse.io/keebo/jobs/5495906008) |
-| Digital Campaigns & Experience Manager | J.S. Held | Charlotte, NC, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/JSHeldLLC/744000164132099) |
-| Growth & Marketing Intern / New-Grad | clera | San Francisco |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/Clera/ba036b8b-143b-4d14-9340-574a7d21fe75) |
-| Temporary Talent Relations and Events Manager | nationalpublicradioinc | Washington, District of Columbia, United States |  | 2026-11-28 | [Apply](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754883005) |
-| Lead, Marketing | cogeco |  |  | 2026-11-28 | [Apply](https://cogeco.wd3.myworkdayjobs.com/en-US/cogeco_careers/job/Quincy-MA/Lead--Marketing_JR10070) |
 <!-- JOBS_TABLE_END -->
 
 <details>
