@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>10,782</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>10,871</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 08:18 UTC</sub>
+<sub>Snapshot 2026-12-02 12:18 UTC</sub>
 
 </div>
 
@@ -50,23 +50,24 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 
 ## Open jobs
 
-**10,782 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
+**10,871 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Director, Marketing | cimgroup | Los Angeles, CA |  | 2026-12-02 | [Apply](https://jobs.lever.co/cimgroup/ad6b11b1-f0cd-4953-a70e-5b2d4573f293) |
+| Director, Marketing | cimgroup | Dallas, TX |  | 2026-12-02 | [Apply](https://jobs.lever.co/cimgroup/246e6e63-186f-4b1c-abde-2f92a8d56a48) |
+| Head of Product Marketing (East Coast US) | n8n | New York, United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/n8n/4ff9131b-5a83-4590-8231-022a17d211f6) |
+| Entry Level Marketing Associate | AlphabeInsightInc | Charlotte, NC, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164737839) |
+| Entry Level Communications Assistant | AlphabeInsightInc | Charlotte, NC, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164738304) |
+| Public Relations Specialist | AlphabeInsightInc | Charlotte, NC, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164739070) |
+| Social Support Contractor | eightsleep | Remote - US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/eightsleep/f5c165fe-7354-4df4-9b6e-e7a5ebc31038) |
 | Associate, Paid Social | realchemistry | Remote - USA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5489634008) |
 | Social Video Producer & Editor (Contract) | public | New York, New York |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/public/jobs/8222003003) |
 | Senior Brand Designer (Contract) | public | New York, New York |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/public/jobs/8222011003) |
-| SEO Manager (Remote) | silverbackstrategies | Remote | $75k-90k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/19531d45-8514-4a86-96da-74e3738e85fa) |
-| Senior SEO Manager (Remote) | silverbackstrategies | Remote | $90k-110k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/178e38a8-51ad-4dd7-83b9-1ba881f38146) |
-| Senior Paid Media Manager (Remote) | silverbackstrategies | Remote | $90k-115k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/31703438-af73-47eb-b19e-e4b466ae3c18) |
 | AI Product Marketing Lead | NielsenIQ | Illinois, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000164735929) |
 | Founder Content Producer | novo | New York | $80k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/novo/cd098a34-4948-4935-968f-c4ce7d7be084) |
 | Sr. Creative Ops Lead, Growth | Hinge Health | San Francisco-HQ | $144k-200k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hinge-health/34f71b7a-057f-4628-80e5-68dcea51a648) |
-| Junior Marketing Coordinator | AlphabeInsightInc | Boston, MA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164727199) |
-| Entry Level Communications Assistant | AlphabeInsightInc | Boston, MA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164726420) |
-| Public Relations Associate | AlphabeInsightInc | Boston, MA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164727037) |
 | New Media Lead | astrocade | Palo Alto | $140k-180k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/astrocade/30371f01-90b0-4217-ac9b-a17b7a22f189) |
 | Manager, Internal Communications | Domino's | Ann Arbor, MI, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164689945) |
 | Director, Communications | Domino's | Ann Arbor, MI, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164706441) |
@@ -74,6 +75,19 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Product Marketing Specialist | simspace-corporation | Remote - U.S. | $65k-95k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/simspace-corporation/15455b8e-4748-422c-ba81-26a0e8577417) |
 | Growth Marketing Manager (Lifecycle) | phantom | Remote-US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/phantom/7d8ded79-dc7c-4129-8f46-42f0405713ed) |
 | Events Manager | Blee | United States | $120k-150k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Blee/8d8b30f3-ffe6-4b4a-8fc7-30f3a3d5495b) |
+| PFAS Technical Training and Communications Development Intern - UNPAID | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-12-01 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600087O&lang=en) |
+| Marketing Analyst Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
+| Marketing Manager | WSP | Washington, DC, United States |  | 2026-12-01 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100390) |
+| Field Marketing Specialist 5 | Oracle | Nashville, TN, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352309) |
+| Field Marketing Specialist 5 | Oracle | Nashville, TN, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352310) |
+| Lead Principal Product Marketing Manager, Trust & Security | Oracle | Seattle, WA, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352225) |
+| Sales and Marketing Specialist - KTVL | Sinclair | Medford, OR, United States |  | 2026-12-01 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17705) |
+| Sales and Marketing Specialist - KMTR | Sinclair | Eugene, OR, United States |  | 2026-12-01 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17704) |
+| Sales and Marketing Specialist | Sinclair | Portland, ME, United States |  | 2026-12-01 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17703) |
+| Growth Marketing Manager: Brand Authority and Demand Creation | Ottimate | US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/57EB74B6E3) |
+| Director of Sales and Marketing (Full-Time) - Manning Square | Navion Senior Solutions | Greer, South Carolina, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/773F7A9CBE) |
+| Director of Sales and Marketing (Full-Time) - Chandler Place IL | Navion Senior Solutions | Rock Hill, South Carolina, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/D7F947E3F1) |
+| Event Manager - Contract | walkme | Raleigh |  | 2026-12-01 | [Apply](https://jobs.lever.co/walkme/9bb2579b-0e6d-4964-9574-be8f690be9b8) |
 | Digital Marketing Specialist | Three Square | Las Vegas, NV |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702280) |
 | (Senior) Marketing Manager 2 - Consumer Insights Lead, Market Research & Brand... | JND | Plano, TX |  | 2026-12-01 | [Apply](https://jnd-inc.breezy.hr/p/734f47935fc6-senior-marketing-manager-2-consumer-insights-lead-market-research-brand-strategy-18638-1) |
 | Director of Product Marketing | verse | San Francisco, CA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/verse/jobs/5498562008) |
@@ -182,29 +196,15 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Associate, Digital Marketing | talos-trading | London, NYC | $100k-125k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/Talos-Trading/ac1aaa86-9f3c-4c99-af70-7ea4b470cf8e) |
 | Content and Brand Marketing Manager | quorum | Washington D.C. |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/quorum/55964459-c185-4c02-a424-8cd49a6f6bb9) |
 | Product Marketing Manager | kin | Remote | $139k-166.5k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/kin/42943609-7d58-4619-a0de-30ff54a2ae02) |
-| Product Marketing Intern, Private Markets Data | Syntax | New York City |  | 2026-12-01 | [Apply](https://jobs.lever.co/syntax/f530148a-9d6c-4638-88e6-496a37202e7e) |
-| Product Marketing Intern, Indices and Syntax Direct | Syntax | New York City |  | 2026-12-01 | [Apply](https://jobs.lever.co/syntax/ef96708d-142c-47d0-9d8f-645d933cb149) |
 | Communications Specialist | City of New York | New York City, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148966) |
 | Paid Media Manager | swap | New York |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/swap/7dd00ba3-5497-469f-8002-7bc49fe0cc18) |
 | Senior Customer & Content Marketing Manager | vetcove | Remote |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/Vetcove/135b5470-25a6-46e8-a234-d4c270b77520) |
 | Senior Email Marketing Specialist | Open Positions at CHEST | Glenview, IL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687588) |
-| Visual Communications Specialist | CesiumAstro | Austin, TX |  | 2026-11-30 | [Apply](https://jobs.lever.co/CesiumAstro/c0c9c6cd-db91-43d8-896b-65257c6bb079) |
 | Senior Digital Growth Strategist | CooperSurgical | Trumbull, CT, United States |  | 2026-11-30 | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13337) |
 | Product & Marketing Analytics Manager | EXL | New York, United States |  | 2026-11-30 | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23251) |
-| Sales and Marketing Specialist | Sinclair | Dayton, OH, United States |  | 2026-11-30 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17698) |
-| Sales and Marketing Specialist | Sinclair | Wilkes Barre, PA, United States |  | 2026-11-30 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17697) |
 | Product Marketing Engineer | Texas Instruments | Tucson, AZ, United States |  | 2026-11-30 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016918) |
 | Senior Living Social Media and Event Manager (Multi-Site) | Oakmont Parkway | Clinton Township, MI |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698515) |
-| Sr Manager, Performance Marketing | Ro | New York, NY |  | 2026-11-30 | [Apply](https://jobs.lever.co/ro/c1f4a9b3-b6a8-4b71-9510-624f21f3354c) |
-| Growth Manager, SEM | Ro | New York, NY |  | 2026-11-30 | [Apply](https://jobs.lever.co/ro/634062a2-f126-4dce-83d2-db88befcbe82) |
 | Product Marketing Manager -ZPA | zscaler | Santa Clara, California, USA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5304061007) |
-| Product Marketing Manager - ThreatLabz | zscaler | Santa Clara, California, USA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5304063007) |
-| Director, Global Growth Marketing & Sales Enablement | SpaceX | New York City, NY |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946270002?gh_jid=8946270002) |
-| Senior Influencer Marketing Campaign Associate | linqia | San Francisco, California, United States |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/linqia/jobs/8966358002?gh_jid=8966358002) |
-| Senior Influencer Marketing Campaign Associate | linqia | Chicago, Illinois, United States |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/linqia/jobs/8966354002?gh_jid=8966354002) |
-| Paid Media and Measurement Strategist, Influencer Marketing | linqia | San Francisco, California, United States |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/linqia/jobs/8966351002?gh_jid=8966351002) |
-| Head of Enterprise B2B Marketing / Growth | fermat | New York, NY; San Francisco, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/fermat/jobs/4527224009) |
-| Senior Director, Marketing | calicolabs | South San Francisco, CA |  | 2026-11-30 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8966334002) |
 <!-- JOBS_TABLE_END -->
 
 <details>
