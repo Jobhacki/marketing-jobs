@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,024</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>10,955</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 04:19 UTC</sub>
+<sub>Snapshot 2026-12-03 08:19 UTC</sub>
 
 </div>
 
@@ -50,27 +50,30 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 
 ## Open jobs
 
-**11,024 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**10,955 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Marketing Lead, Legendary Headwear | JUNK | Bentonville, AR, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7a1edbd8-73dc-48b7-8f73-48dc403576b5&ccId=19000101_000001&jobId=593817&lang=en_US&source=CC2) |
 | Channel Marketing Manager | FortuneBrands | Deerfield, ILLINOIS, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/FortuneBrands/744000164946869) |
 | GROWTH OPPORTUNITIES Shift Lead (7532) | Domino's | Herriman, UT, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164934603) |
 | Senior Manager, Brand & Integrated Marketing | poshmark | US California (Redwood City) - Office | $141.176k-199.412k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/poshmark/a9078d0f-6d63-42c9-b5d0-f1d6f9c1ab5e) |
 | Manager, Creator Partnerships & Influencer Growth | owner | Remote - United States |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/owner/4c4db5f8-328a-4c59-a232-1db526ca78ea) |
 | Head of Performance Marketing | leland | Leland HQ - Lehi, UT |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/leland/6601534e-50e3-44e8-b78a-f45ad25cca26) |
 | Graphic Design & Social Media Intern (Intern) | anpublishing1 | New York, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/anpublishing1/744000164947809) |
+| SEO Strategist | Above the Bar Marketing LLC | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4004749) |
+| Senior Communications & Content Manager | Agile Robots | Palo Ato, California, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/10E7794FBC) |
+| Sr Product Marketing Manager, FinOps for AI | AG Consulting Partners, Inc. | Washington, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/A2EE5D0A91) |
+| Email Marketing Specialist | AE Perkins | Dallas, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/B90C0B3AD6) |
+| Strategic Growth Manager | NIVA Health | Dallas, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/3C17F840EC) |
+| VP, Growth Programs Marketing | workwave | Remote, US | $211k-266k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/workwave/d43625a5-e494-4f8d-aa5e-de04c151669b) |
+| Event Marketer | vida | United States | $75k-85k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/vida/5537fc4e-953d-4c3e-8aea-13b3a64f0ed6) |
+| Member of General Staff, Product Communications | Mubit | San Francisco |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/mubit/1bb0f645-652c-47e1-940c-f921e685a9ce) |
 | Internal Communications Lead | wing | Palo Alto, California |  | 2026-12-02 | [Apply](https://wing.com/careers/8935909002?gh_jid=8935909002) |
 | Growth Marketing Manager | tulip | Somerville, MA |  | 2026-12-02 | [Apply](https://tulip.co/careers/job-posting/?gh_jid=8223043003) |
 | VP, Marketing | philzcoffeecareers | California - Los Angeles Market |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/philzcoffeecareers/jobs/8223038003) |
 | Product Marketing Manager, Corporate Legal | litify | Anywhere, USA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/litify/jobs/8438831) |
 | Business Manager - Gaming Marketing & Operations | bpcs | Redmond, WA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/bpcs/jobs/8440229) |
-| Jr.Social Media Manager | digitalmediamanagement | United States | $16.83-24.04/hr | 2026-12-02 | [Apply](https://jobs.lever.co/digitalmediamanagement/9d824dbc-b8e1-4bd9-9578-54a234eaf69f) |
-| Jr Social Media Manager | digitalmediamanagement | United States | $16.83-24.04/hr | 2026-12-02 | [Apply](https://jobs.lever.co/digitalmediamanagement/e95b5f68-b283-4214-9f79-85196461c2d2) |
-| Jr - Social Media Manager | digitalmediamanagement | United States | $16.83-24.04/hr | 2026-12-02 | [Apply](https://jobs.lever.co/digitalmediamanagement/456b4a79-4494-4845-9323-1ed2a5705582) |
-| Spring 2027 Communications Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/3fca420b-be84-4f05-95e9-15e702ff7120) |
 | Associate Director, SEO + AEO | vaynermedia | United States- New York, NY |  | 2026-12-02 | [Apply](https://vaynermedia.com/careers?gh_jid=8439289) |
 | Manager, Growth Marketing - Offer Strategy & Referrals | tastylive | Chicago, IL |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6270287004) |
 | Platform Partner Marketing Manager | Stripe | US-Remote or San Francisco |  | 2026-12-02 | [Apply](https://stripe.com/jobs/search?gh_jid=8404125) |
@@ -127,6 +130,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Content Marketing Manager | rithum | United States - Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/rithum/jobs/8435837) |
 | Associate Account Director (Healthcare Communications) | realchemistry | Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambert... |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5498392008) |
 | 21GRAMS- Senior Copywriter | realchemistry | Boston - Massachusetts; Chicago - Illinois; Lambertville - New Jersey... |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5470095008) |
+| Sr. Video Editor | quince | United States, Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/quince/jobs/5497687008) |
 | Brokerage Growth Associate | orchard | Remote, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/orchard/jobs/8967857002) |
 | Marketing Manager, Diner Marketing (Hybrid) | opentable | New York, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/opentable/jobs/8966464002) |
 | Communications Specialist | oldcastlebuildingenvelope | Dallas, TX |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4531193009) |
@@ -186,16 +190,11 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Head of Demand Generation | ema | Mountain View, California |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/ema/5a0c1c9e-c23e-4541-b088-b4d4c8d4fad9) |
 | Merchant Marketing Manager | claritypay | New York City | $90k-130k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/claritypay/5ffb2012-40d4-4760-9396-a5de7f3ff9b0) |
 | VP of Marketing | accelerationpartners | Boston, Massachusetts; New York, New York; Philadelphia, Pennsylvania... |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/accelerationpartners/jobs/8434255) |
-| Director, Marketing | cimgroup | Los Angeles, CA |  | 2026-12-02 | [Apply](https://jobs.lever.co/cimgroup/ad6b11b1-f0cd-4953-a70e-5b2d4573f293) |
-| Director, Marketing | cimgroup | Dallas, TX |  | 2026-12-02 | [Apply](https://jobs.lever.co/cimgroup/246e6e63-186f-4b1c-abde-2f92a8d56a48) |
 | Head of Product Marketing (East Coast US) | n8n | New York, United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/n8n/4ff9131b-5a83-4590-8231-022a17d211f6) |
 | Social Support Contractor | eightsleep | Remote - US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/eightsleep/f5c165fe-7354-4df4-9b6e-e7a5ebc31038) |
 | Associate, Paid Social | realchemistry | Remote - USA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5489634008) |
 | Social Video Producer & Editor (Contract) | public | New York, New York |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/public/jobs/8222003003) |
 | Senior Brand Designer (Contract) | public | New York, New York |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/public/jobs/8222011003) |
-| SEO Manager (Remote) | silverbackstrategies | Remote | $75k-90k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/19531d45-8514-4a86-96da-74e3738e85fa) |
-| Senior SEO Manager (Remote) | silverbackstrategies | Remote | $90k-110k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/178e38a8-51ad-4dd7-83b9-1ba881f38146) |
-| Senior Paid Media Manager (Remote) | silverbackstrategies | Remote | $90k-115k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/31703438-af73-47eb-b19e-e4b466ae3c18) |
 | AI Product Marketing Lead | NielsenIQ | Illinois, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000164735929) |
 | Founder Content Producer | novo | New York | $80k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/novo/cd098a34-4948-4935-968f-c4ce7d7be084) |
 | Sr. Creative Ops Lead, Growth | Hinge Health | San Francisco-HQ | $144k-200k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hinge-health/34f71b7a-057f-4628-80e5-68dcea51a648) |
@@ -205,6 +204,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Marketing Coordinator | sweatpals | Austin Office | $65k-85k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sweatpals/90c260c6-a936-40fb-8d49-97415b835f02) |
 | Product Marketing Specialist | simspace-corporation | Remote - U.S. | $65k-95k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/simspace-corporation/15455b8e-4748-422c-ba81-26a0e8577417) |
 | Growth Marketing Manager (Lifecycle) | phantom | Remote-US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/phantom/7d8ded79-dc7c-4129-8f46-42f0405713ed) |
+| Events Manager | Blee | United States | $120k-150k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Blee/8d8b30f3-ffe6-4b4a-8fc7-30f3a3d5495b) |
 <!-- JOBS_TABLE_END -->
 
 <details>
