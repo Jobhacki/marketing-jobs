@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>10,955</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>10,908</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 08:19 UTC</sub>
+<sub>Snapshot 2026-12-03 12:19 UTC</sub>
 
 </div>
 
@@ -50,24 +50,29 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 
 ## Open jobs
 
-**10,955 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system.
+**10,908 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 12:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Manager, Social & Content | inmobi | New York |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/inmobi/jobs/8354710) |
+| Manager, Marketing | inmobi | New York |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/inmobi/jobs/8364681) |
+| Deputy Chief of Communications | City of New York | New York City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017210691) |
+| Director of Design, Bureau of Communications | City of New York | Long Island City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017210611) |
+| Senior Director Demand Generation | commercetools | Boston, Massachusetts, United States (Hybrid) |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/commercetools/jobs/8223152003) |
+| Director of Marketing | tracebit | New York | $150k-250k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/tracebit/b82a48c0-a7e8-42c1-b349-a9b7d5283733) |
+| Product Marketing Manager - PostgreSQL(Remote) | percona | EMEA |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/percona/48302451-9369-4824-a6fa-70ce79b060d6) |
 | Channel Marketing Manager | FortuneBrands | Deerfield, ILLINOIS, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/FortuneBrands/744000164946869) |
 | GROWTH OPPORTUNITIES Shift Lead (7532) | Domino's | Herriman, UT, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164934603) |
 | Senior Manager, Brand & Integrated Marketing | poshmark | US California (Redwood City) - Office | $141.176k-199.412k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/poshmark/a9078d0f-6d63-42c9-b5d0-f1d6f9c1ab5e) |
 | Manager, Creator Partnerships & Influencer Growth | owner | Remote - United States |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/owner/4c4db5f8-328a-4c59-a232-1db526ca78ea) |
 | Head of Performance Marketing | leland | Leland HQ - Lehi, UT |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/leland/6601534e-50e3-44e8-b78a-f45ad25cca26) |
 | Graphic Design & Social Media Intern (Intern) | anpublishing1 | New York, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/anpublishing1/744000164947809) |
+| Marketing Intern – Water (Summer 2027) | Stantec | Boise, ID, United States |  | 2026-12-02 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009129) |
+| Sales and Marketing Specialist | Sinclair | Portland, OR, United States |  | 2026-12-02 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17715) |
+| Sales and Marketing Assistant | Sinclair | Mobile, AL, United States |  | 2026-12-02 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17660) |
+| COMMUNICATIONS COORDINATOR | ADP employer a4a17fb0 | South Fulton, GA, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a4a17fb0-464c-4512-9e8d-1d4c6880cfdc&ccId=19000101_000001&jobId=576962&lang=en_US&source=CC2) |
 | SEO Strategist | Above the Bar Marketing LLC | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4004749) |
-| Senior Communications & Content Manager | Agile Robots | Palo Ato, California, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/10E7794FBC) |
-| Sr Product Marketing Manager, FinOps for AI | AG Consulting Partners, Inc. | Washington, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/A2EE5D0A91) |
-| Email Marketing Specialist | AE Perkins | Dallas, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/B90C0B3AD6) |
-| Strategic Growth Manager | NIVA Health | Dallas, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/3C17F840EC) |
-| VP, Growth Programs Marketing | workwave | Remote, US | $211k-266k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/workwave/d43625a5-e494-4f8d-aa5e-de04c151669b) |
-| Event Marketer | vida | United States | $75k-85k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/vida/5537fc4e-953d-4c3e-8aea-13b3a64f0ed6) |
 | Member of General Staff, Product Communications | Mubit | San Francisco |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/mubit/1bb0f645-652c-47e1-940c-f921e685a9ce) |
 | Internal Communications Lead | wing | Palo Alto, California |  | 2026-12-02 | [Apply](https://wing.com/careers/8935909002?gh_jid=8935909002) |
 | Growth Marketing Manager | tulip | Somerville, MA |  | 2026-12-02 | [Apply](https://tulip.co/careers/job-posting/?gh_jid=8223043003) |
@@ -119,7 +124,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Manager, Growth Sales | zenput | United States |  | 2026-12-02 | [Apply](https://www.crunchtime.com/open-positions?gh_jid=6262106004) |
 | Social Content Manager | whalarinc | New York, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/whalarinc/jobs/6267866004) |
 | Events Manager | uniteus | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/uniteus/jobs/8969249002) |
-| Associate Director, Marketing Strategy & Premium Video - The Orchard | theorchard | Miami, Florida |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/theorchard/jobs/8965786002) |
 | Head of Social + Viral Content (Remote) | terzo | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/terzo/jobs/4530784009) |
 | Senior Product Marketing Manager | syndio | Remote Home Office - United States |  | 2026-12-02 | [Apply](https://synd.io/careers/?gh_jid=6277558004) |
 | Associate Director, Marketing Strategy & Premium Video - The Orchard | sonymusicentertainment | United States, Florida, Miami |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966168002) |
@@ -175,6 +179,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Sr Director, Product Marketing and Strategy | accela | Remote Based - US |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/accela/jobs/8435001) |
 | Director, Integrated Media | Zocdoc | New York, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/zocdoc/jobs/8414098) |
 | Marketing – Employer and Brand Marketing – Assistant Vice President | stage | Boston |  | 2026-12-02 | [Apply](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6270668004) |
+| Senior Product Marketing Manager, Customer Education | influ2 | United States |  | 2026-12-02 | [Apply](https://jobs.lever.co/influ2/f2b5c741-f91f-4683-bb5d-1b5b47855b0e) |
 | Senior Manager, Digital Product Marketing | Trupanion | Seattle, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Trupanion1/744000164818054) |
 | Senior Manager, Blue Sky & Product Development, Beauty & Fragrance Private Labe... | maesa | New York |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/maesa/jobs/8968629002) |
 | Influencer Marketing Account Lead | later | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/later/jobs/8966841002) |
@@ -190,6 +195,8 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Head of Demand Generation | ema | Mountain View, California |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/ema/5a0c1c9e-c23e-4541-b088-b4d4c8d4fad9) |
 | Merchant Marketing Manager | claritypay | New York City | $90k-130k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/claritypay/5ffb2012-40d4-4760-9396-a5de7f3ff9b0) |
 | VP of Marketing | accelerationpartners | Boston, Massachusetts; New York, New York; Philadelphia, Pennsylvania... |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/accelerationpartners/jobs/8434255) |
+| VP of Digital Marketing | crumbl | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/crumbl/39189f19-51c1-4f27-94e5-14b432a179e4) |
+| Director of Social Media | crumbl | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/crumbl/191d7fcd-2aa4-403e-bf8c-94ecdead2165) |
 | Head of Product Marketing (East Coast US) | n8n | New York, United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/n8n/4ff9131b-5a83-4590-8231-022a17d211f6) |
 | Social Support Contractor | eightsleep | Remote - US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/eightsleep/f5c165fe-7354-4df4-9b6e-e7a5ebc31038) |
 | Associate, Paid Social | realchemistry | Remote - USA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5489634008) |
@@ -198,13 +205,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | AI Product Marketing Lead | NielsenIQ | Illinois, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000164735929) |
 | Founder Content Producer | novo | New York | $80k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/novo/cd098a34-4948-4935-968f-c4ce7d7be084) |
 | Sr. Creative Ops Lead, Growth | Hinge Health | San Francisco-HQ | $144k-200k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hinge-health/34f71b7a-057f-4628-80e5-68dcea51a648) |
-| New Media Lead | astrocade | Palo Alto | $140k-180k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/astrocade/30371f01-90b0-4217-ac9b-a17b7a22f189) |
-| Manager, Internal Communications | Domino's | Ann Arbor, MI, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164689945) |
-| Director, Communications | Domino's | Ann Arbor, MI, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164706441) |
-| Marketing Coordinator | sweatpals | Austin Office | $65k-85k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sweatpals/90c260c6-a936-40fb-8d49-97415b835f02) |
-| Product Marketing Specialist | simspace-corporation | Remote - U.S. | $65k-95k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/simspace-corporation/15455b8e-4748-422c-ba81-26a0e8577417) |
-| Growth Marketing Manager (Lifecycle) | phantom | Remote-US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/phantom/7d8ded79-dc7c-4129-8f46-42f0405713ed) |
-| Events Manager | Blee | United States | $120k-150k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Blee/8d8b30f3-ffe6-4b4a-8fc7-30f3a3d5495b) |
 <!-- JOBS_TABLE_END -->
 
 <details>
