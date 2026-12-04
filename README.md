@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,244</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,186</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 12:20 UTC</sub>
+<sub>Snapshot 2026-12-04 16:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,29 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 
 ## Open jobs
 
-**11,244 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 12:20 UTC.** Apply links go to the employer's career page or hiring system.
+**11,186 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 16:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Manager, Communications & Marketing | grda | 2 Locations |  | 2026-12-04 | [Apply](https://grda.wd12.myworkdayjobs.com/en-US/external/job/Chouteau-Oklahoma/Manager--Communications---Marketing_JR26100739) |
+| Senior Director, Corporate Communications | zenasbio | Waltham, MA |  | 2026-12-04 | [Apply](https://zenasbio.com/job-opening/?gh_jid=6280655004) |
+| Director, Patient & Nurse Marketing, Obexelimab | zenasbio | Waltham, MA |  | 2026-12-04 | [Apply](https://zenasbio.com/job-opening/?gh_jid=6280650004) |
+| Social Intelligence Analyst supporting Nvidia | sustainabletalent | Santa Clara, CA |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/sustainabletalent/jobs/4760827005) |
+| Sports Marketing Manager | SoFi | San Francisco, CA |  | 2026-12-04 | [Apply](https://sofi.com/careers/job/8222370003?gh_jid=8222370003) |
+| Vice President of Product Marketing | showpad | Boston |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/showpad/jobs/8446422) |
+| Product Growth Marketer | roller | Austin, Texas |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/roller/jobs/5317016007) |
+| Senior Manager, Growth Marketing Strategy & Analytics | Reddit | Remote - United States |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8446546) |
+| Associate/Senior Associate - Sourcing (Marketing) Procurement Services (FUTURE... | WNS Global Services | PITTSBURGH, NA, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/WNSGlobalServices144/744000165261559) |
+| Creative Director | EVERSANA | Chicago, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/EVERSANA1/744000165256779) |
+| Communications Director, North America | celonis | New York, US, New York |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003) |
+| Growth Director – U.S. Special Operations Command (SOCOM) | runetech | Rosslyn, VA | $180k-210k/yr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/runetech/3e3a4266-be45-40d2-9c2f-aae751b84b0d) |
+| Field Marketing Manager | hyperexponential | New York (hybrid) | $105k-145k/yr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/hyperexponential/2ef7a6cd-a96b-487b-95ef-99bd6548dee7) |
+| Policy Communications Manager, DC | Anthropic | Washington, DC |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5499471008) |
+| Director, Migraine Marketing External Engagement | AbbVie | Florham Park, NJ, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017245444) |
+| Director, Migraine Marketing External Engagement | AbbVie | Mettawa, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017245826) |
+| HCP Marketing Manager I/II – Rheumatology | AbbVie | Mettawa, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017246061) |
+| Director of Field Marketing | alternativepayments | Flexible (US or CAD) |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/alternativepayments/a7aaad71-e481-42c0-936e-e25ee65e7f71) |
 | Manager, Brand Media & Growth | engine | Remote - US |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/engine/jobs/8206878003) |
 | Product Marketing Manager - Dressly | skelar | Global, Remote |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf) |
 | Senior Growth Analyst | lendable | Virginia |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Zable/a61635bc-e519-4675-ad2f-4f3c687dea59) |
@@ -76,8 +94,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Integrated Marketing Specialist | Vertiv | Westerville, OH, United States |  | 2026-12-03 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285879) |
 | Senior Content Creator | Sinclair | Harrisburg, PA, United States |  | 2026-12-03 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17722) |
 | Sales and Marketing Associate | Sinclair | Fresno, CA, United States |  | 2026-12-03 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17710) |
-| Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | neighbor | Lehi, UT |  | 2026-12-03 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032) |
-| Associate Copywriter | life | Edmond, OK |  | 2026-12-03 | [Apply](https://jobs.lever.co/life/7f2daca6-d8ab-4cd9-9c9c-cf60791ba325) |
 | (Entry Level) Marketing Analyst/Coordinator 3 - D2C eCommerce Marketing and Pro... | JND | Plano, TX |  | 2026-12-03 | [Apply](https://jnd-inc.breezy.hr/p/9627a6a50b00-entry-level-marketing-analyst-coordinator-3-d2c-ecommerce-marketing-and-project-coordination-home-appliance-18632-1) |
 | Shift Lead MOD-Marketing Manager | Fernley Pioneer Gaming | Fernley, NV |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710266) |
 | Director of Demand Generation | rti | Denver, Colorado |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/rti/jobs/8444626) |
@@ -85,6 +101,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Senior Director, Content Strategy | bgbx | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/bgbx/jobs/8444795) |
 | US Demand Generation Manager,-Early Careers, LHH (NYC / Trii-State location pre... | LHH (Global) | New York, NY, United States |  | 2026-12-03 | [Apply](https://jobs.jobvite.com/ezra/job/oWU9Bfwk) |
 | Social Media and Brand Manager Early Careers, LHH (NYC; Tri-State location pref... | LHH (Global) | New York, NY, United States |  | 2026-12-03 | [Apply](https://jobs.jobvite.com/ezra/job/o8U9Bfww) |
+| Paid Social Manager | Artifactuprising Com | Denver, CO | $90k-105k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/artifactuprising.com/d1c2d0ed-e455-4e83-a6c0-577d0e5c9b68) |
 | Retention Growth Manager - LATAM | zscaler | Remote - USA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5302887007) |
 | Retention Growth Manager | zscaler | Remote - USA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5302889007) |
 | Director, Partner Product Marketing | Zocdoc | New York, NY |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/zocdoc/jobs/8357114) |
@@ -120,15 +137,12 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Director, Field Marketing | California Closets | Phoenix, AZ, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CaliforniaClosets/744000165135769) |
 | Founding Product Marketer | Garage | New York City | $140k-200k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/garage/8afb1bd2-4f8a-42ea-b27e-527dba6f4571) |
 | Events Lead | Gamma | New York |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/gamma/99c88705-0c99-4355-8b2e-11734a4f381c) |
-| Market Access Marketing Manager | AbbVie | San Juan, San Juan, PR |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017233146) |
 | Sr. Demand Generation Manager | ambient.ai | Redwood City | $150k-170k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/ambient.ai/796dc34b-c5dc-4916-ada0-f58354acefb4) |
-| Social Media Manager | digitalmediamanagement | United States | $52k-62k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/digitalmediamanagement/75718cd1-b8de-4ce3-877e-62843b3a31fe) |
 | Lead HRBP Sales and Marketing | wrike | US - Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/wrike/jobs/4760097005) |
 | Senior Associate, Marketing Operations - Data & Intelligence | Toast | Remote, US |  | 2026-12-03 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8347922) |
 | Senior Growth Solutions Specialist | thetradedesk | Chicago |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/thetradedesk/jobs/5291249007) |
 | Director, Demand Generation | submittable | Remote, US |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/submittable/jobs/6279954004) |
 | Senior Manager, Talent Brand | Samsara | San Francisco - SF9 |  | 2026-12-03 | [Apply](https://www.samsara.com/company/careers/roles/8433297?gh_jid=8433297) |
-| Director of Growth Marketing, BRANDco. & Inked | place | Orlando, FL |  | 2026-12-03 | [Apply](https://place.com/corporate-careers/4760482005?gh_jid=4760482005) |
 | Sr. Manager, Internal and External Communications | Peloton | Woodinville, Washington |  | 2026-12-03 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8434912) |
 | Senior Product Marketing Manager - Storage Security | opswat | AMER - Remote |  | 2026-12-03 | [Apply](https://www.opswat.com/jobs/4760422005?gh_jid=4760422005) |
 | Director of Marketing - Storage Security | opswat | AMER - Remote |  | 2026-12-03 | [Apply](https://www.opswat.com/jobs/4760421005?gh_jid=4760421005) |
@@ -150,6 +164,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Sr. Product Marketing Manager, Patient | rula | Remote - United States | $166k-192.85k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rula/0fb8a095-9af4-470d-8422-378059fda64a) |
 | Creative Copywriter | Blend360 | Toronto, ONTARIO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Blend360/744000165101299) |
 | Creative Designer | Blend360 | Toronto, ONTARIO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Blend360/744000165101349) |
+| Director, Outbound Operations & Growth Development | foodsmart | Remote (US) | $120k-145k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/foodsmart/0b7fbb17-a5c4-40b4-a766-9f8f541cba6b) |
 | Talent Brand Manager | Brex | San Francisco, California, United States |  | 2026-12-03 | [Apply](https://www.brex.com/careers/8965434002?gh_jid=8965434002) |
 | Talent Brand Manager | Brex | New York, New York, United States |  | 2026-12-03 | [Apply](https://www.brex.com/careers/8970830002?gh_jid=8970830002) |
 | Head of Product Marketing | lambda | San Francisco Office (Second St) | $284k-420k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Lambda/eea6a08f-f446-4117-8ac7-f9d48f980539) |
@@ -160,8 +175,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Social Media Lead | dubclub | Chicago Office |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/DubClub/eac867b3-6fd2-4bb6-986f-4ccfebb330cd) |
 | Marketing and Communications Specialist | d-matrix | Santa Clara | $75k-90k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/d-Matrix/14d27bfa-6f23-4572-96d6-b38924ade378) |
 | Senior Marketing Lead | AIRCommunities | Denver, CO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AIRCommunities/744000165085189) |
-| Regional Marketing Manager, I/II (Gulf Coast) – Migraine (Remote) | AbbVie | Dallas, TX, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017223986) |
-| Regional Marketing Manager, I/II (Southeast) – Migraine (Remote) | AbbVie | Atlanta, GA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017224076) |
 | Marketing Content Lead | bayesianhealth | Remote - US Only |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/843e8b04-758f-4f22-8133-95ec3dc191d4) |
 | Lead Web Content Editor | themichaeljfoxfoundation | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/themichaeljfoxfoundation/jobs/4512201009) |
 | Social Media Marketing Associate | rvohealth | Charlotte, North Carolina, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/rvohealth/jobs/4760393005) |
@@ -192,19 +205,6 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | GROWTH OPPORTUNITIES Shift Lead (7532) | Domino's | Herriman, UT, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164934603) |
 | Senior Manager, Brand & Integrated Marketing | poshmark | US California (Redwood City) - Office | $141.176k-199.412k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/poshmark/a9078d0f-6d63-42c9-b5d0-f1d6f9c1ab5e) |
 | Manager, Creator Partnerships & Influencer Growth | owner | Remote - United States |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/owner/4c4db5f8-328a-4c59-a232-1db526ca78ea) |
-| Head of Performance Marketing | leland | Leland HQ - Lehi, UT |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/leland/6601534e-50e3-44e8-b78a-f45ad25cca26) |
-| Graphic Design & Social Media Intern (Intern) | anpublishing1 | New York, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/anpublishing1/744000164947809) |
-| Field Marketing Coordinator | Everstory Partners | Altamonte Springs, FL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700465) |
-| Corporate Sales & Marketing Development Manager | Camarillo Fitness Management Holdings LLC | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705759) |
-| Full-Time / FC Dallas / Marketing Coordinator | FC Dallas | Frisco, TX, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/fcdallas/job/oByaBfwE) |
-| Agentic Change & Communications Coordinator | salesforce | Illinois - Chicago |  | 2026-12-02 | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/futureforce_newgradroles/job/Illinois---Chicago/Agentic-Change---Communications-Coordinator_JR369199) |
-| Marketing Intern – Water (Summer 2027) | Stantec | Boise, ID, United States |  | 2026-12-02 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009129) |
-| Sales and Marketing Specialist | Sinclair | Portland, OR, United States |  | 2026-12-02 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17715) |
-| SEO Strategist | Above the Bar Marketing LLC | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4004749) |
-| Member of General Staff, Product Communications | Mubit | San Francisco |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/mubit/1bb0f645-652c-47e1-940c-f921e685a9ce) |
-| Internal Communications Lead | wing | Palo Alto, California |  | 2026-12-02 | [Apply](https://wing.com/careers/8935909002?gh_jid=8935909002) |
-| Growth Marketing Manager | tulip | Somerville, MA |  | 2026-12-02 | [Apply](https://tulip.co/careers/job-posting/?gh_jid=8223043003) |
-| VP, Marketing | philzcoffeecareers | California - Los Angeles Market |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/philzcoffeecareers/jobs/8223038003) |
 <!-- JOBS_TABLE_END -->
 
 <details>
