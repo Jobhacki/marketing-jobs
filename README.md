@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,135</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,244</h3><sub>open marketing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 08:19 UTC</sub>
+<sub>Snapshot 2026-12-04 12:20 UTC</sub>
 
 </div>
 
@@ -50,11 +50,14 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 
 ## Open jobs
 
-**11,135 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 08:19 UTC.** Apply links go to the employer's career page or hiring system.
+**11,244 open marketing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 12:20 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Manager, Brand Media & Growth | engine | Remote - US |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/engine/jobs/8206878003) |
+| Product Marketing Manager - Dressly | skelar | Global, Remote |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf) |
+| Senior Growth Analyst | lendable | Virginia |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Zable/a61635bc-e519-4675-ad2f-4f3c687dea59) |
 | Advertising Agent | AlphabeInsightInc | Houston, TX, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000165168029) |
 | Advertising Agent | AlphabeInsightInc | Columbus, OH, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000165173190) |
 | Assistant Brand Executive | AlphabeInsightInc | Columbus, OH, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000165174479) |
@@ -65,14 +68,20 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Product Marketing Intern | crusoe | Bellevue, WA - US |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Crusoe/182e0687-8f00-4930-8650-fe17b0b4f075) |
 | Marketing Events Intern | crusoe | San Francisco, CA - US |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca) |
 | Community & School Leader Marketing Manager | classdojo | Remote |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ClassDojo/655951bd-d69b-4158-a882-1c6bcd31d038) |
+| Marketing Development Program (MDP May 2027) | Emerson Electric | Elyria, OH, United States |  | 2026-12-03 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014973) |
+| Change Communications & Engagement Specialist | CooperSurgical | Victor, NY, United States |  | 2026-12-03 | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13425) |
+| Head of Account Marketing | Pearson | United States |  | 2026-12-03 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26893) |
+| Corporate Communications Specialist | Navy Federal | Pensacola, FL, United States |  | 2026-12-03 | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34268) |
+| Intermediate Professional, Communications and Public Involvement | WSP | Oakland, CA, United States |  | 2026-12-03 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99563) |
+| Integrated Marketing Specialist | Vertiv | Westerville, OH, United States |  | 2026-12-03 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285879) |
+| Senior Content Creator | Sinclair | Harrisburg, PA, United States |  | 2026-12-03 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17722) |
+| Sales and Marketing Associate | Sinclair | Fresno, CA, United States |  | 2026-12-03 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17710) |
+| Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | neighbor | Lehi, UT |  | 2026-12-03 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032) |
+| Associate Copywriter | life | Edmond, OK |  | 2026-12-03 | [Apply](https://jobs.lever.co/life/7f2daca6-d8ab-4cd9-9c9c-cf60791ba325) |
 | (Entry Level) Marketing Analyst/Coordinator 3 - D2C eCommerce Marketing and Pro... | JND | Plano, TX |  | 2026-12-03 | [Apply](https://jnd-inc.breezy.hr/p/9627a6a50b00-entry-level-marketing-analyst-coordinator-3-d2c-ecommerce-marketing-and-project-coordination-home-appliance-18632-1) |
-| Digital Marketing Manager | OCM | Omaha, NE, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=feb51818-3fb0-423e-bbb9-46c38b960a2f&ccId=19000101_000001&jobId=756478&lang=en_US&source=CC2) |
-| Growth Associate, Field & ABM | JeffreyM Consulting | San Francisco, California, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/FA6A73E34D) |
-| Growth Associate | JeffreyM Consulting | San Francisco, California, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/359EF5934D) |
-| 2027 Summer Day Camp Photographer/Social Media Intern, Camp Grossman | JCC Greater Boston | Dover, Massachusetts, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/77FA274252) |
-| Product Marketing Manager - Category | directsupply | Milwaukee, WI |  | 2026-12-03 | [Apply](https://directsupply.wd501.myworkdayjobs.com/en-US/direct-supply-careers/job/Milwaukee-WI/Product-Marketing-Manager---Category_REQ-2026-2654-1) |
 | Shift Lead MOD-Marketing Manager | Fernley Pioneer Gaming | Fernley, NV |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710266) |
 | Director of Demand Generation | rti | Denver, Colorado |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/rti/jobs/8444626) |
+| Sr. Marketing and Partnership Manager, Demand Generation | NewsBreak | Mountain View, California, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4733955006) |
 | Senior Director, Content Strategy | bgbx | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/bgbx/jobs/8444795) |
 | US Demand Generation Manager,-Early Careers, LHH (NYC / Trii-State location pre... | LHH (Global) | New York, NY, United States |  | 2026-12-03 | [Apply](https://jobs.jobvite.com/ezra/job/oWU9Bfwk) |
 | Social Media and Brand Manager Early Careers, LHH (NYC; Tri-State location pref... | LHH (Global) | New York, NY, United States |  | 2026-12-03 | [Apply](https://jobs.jobvite.com/ezra/job/o8U9Bfww) |
@@ -113,7 +122,7 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Events Lead | Gamma | New York |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/gamma/99c88705-0c99-4355-8b2e-11734a4f381c) |
 | Market Access Marketing Manager | AbbVie | San Juan, San Juan, PR |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017233146) |
 | Sr. Demand Generation Manager | ambient.ai | Redwood City | $150k-170k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/ambient.ai/796dc34b-c5dc-4916-ada0-f58354acefb4) |
-| Field Marketing Manager | infios | REC ONLY - Remote US |  | 2026-12-03 | [Apply](https://infios.wd502.myworkdayjobs.com/en-US/infios/job/REC-ONLY---Remote-US/Field-Marketing-Manager_JR103082) |
+| Social Media Manager | digitalmediamanagement | United States | $52k-62k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/digitalmediamanagement/75718cd1-b8de-4ce3-877e-62843b3a31fe) |
 | Lead HRBP Sales and Marketing | wrike | US - Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/wrike/jobs/4760097005) |
 | Senior Associate, Marketing Operations - Data & Intelligence | Toast | Remote, US |  | 2026-12-03 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8347922) |
 | Senior Growth Solutions Specialist | thetradedesk | Chicago |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/thetradedesk/jobs/5291249007) |
@@ -188,23 +197,14 @@ Explore marketing, growth, and brand roles in this fresh slice of jobs taken fro
 | Field Marketing Coordinator | Everstory Partners | Altamonte Springs, FL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700465) |
 | Corporate Sales & Marketing Development Manager | Camarillo Fitness Management Holdings LLC | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705759) |
 | Full-Time / FC Dallas / Marketing Coordinator | FC Dallas | Frisco, TX, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/fcdallas/job/oByaBfwE) |
+| Agentic Change & Communications Coordinator | salesforce | Illinois - Chicago |  | 2026-12-02 | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/futureforce_newgradroles/job/Illinois---Chicago/Agentic-Change---Communications-Coordinator_JR369199) |
 | Marketing Intern – Water (Summer 2027) | Stantec | Boise, ID, United States |  | 2026-12-02 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009129) |
 | Sales and Marketing Specialist | Sinclair | Portland, OR, United States |  | 2026-12-02 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17715) |
-| Sales and Marketing Assistant | Sinclair | Mobile, AL, United States |  | 2026-12-02 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17660) |
 | SEO Strategist | Above the Bar Marketing LLC | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4004749) |
 | Member of General Staff, Product Communications | Mubit | San Francisco |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/mubit/1bb0f645-652c-47e1-940c-f921e685a9ce) |
 | Internal Communications Lead | wing | Palo Alto, California |  | 2026-12-02 | [Apply](https://wing.com/careers/8935909002?gh_jid=8935909002) |
 | Growth Marketing Manager | tulip | Somerville, MA |  | 2026-12-02 | [Apply](https://tulip.co/careers/job-posting/?gh_jid=8223043003) |
 | VP, Marketing | philzcoffeecareers | California - Los Angeles Market |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/philzcoffeecareers/jobs/8223038003) |
-| Product Marketing Manager, Corporate Legal | litify | Anywhere, USA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/litify/jobs/8438831) |
-| Business Manager - Gaming Marketing & Operations | bpcs | Redmond, WA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/bpcs/jobs/8440229) |
-| Associate Director, SEO + AEO | vaynermedia | United States- New York, NY |  | 2026-12-02 | [Apply](https://vaynermedia.com/careers?gh_jid=8439289) |
-| Manager, Growth Marketing - Offer Strategy & Referrals | tastylive | Chicago, IL |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6270287004) |
-| Platform Partner Marketing Manager | Stripe | US-Remote or San Francisco |  | 2026-12-02 | [Apply](https://stripe.com/jobs/search?gh_jid=8404125) |
-| Marketing Events Manager | stratacareers | Chicago, IL |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/stratacareers/jobs/8219795003) |
-| Marketing Assistant | scorpionenterprisesllc | Valencia, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/scorpionenterprisesllc/jobs/5486718008) |
-| Marketing Assistant | scorpionenterprisesllc | Las Vegas, NV |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/scorpionenterprisesllc/jobs/5486717008) |
-| Director, Marketing Creative Direction - Unpublished R&D Product | riotgames | Los Angeles, USA |  | 2026-12-02 | [Apply](https://www.riotgames.com/en/work-with-us/job/8244016?gh_jid=8244016) |
 <!-- JOBS_TABLE_END -->
 
 <details>
